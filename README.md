@@ -20,7 +20,7 @@ I enjoy exploring data, understanding business problems, and turning data into m
 *Coming soon! I'll be adding my Data Analytics projects here.*
 
 ### 📫 Connect With Me
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/bharathi-madhu-575410239)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/bharathi-madhu-575410239/)
 
 ---
 
