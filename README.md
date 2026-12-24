@@ -17,7 +17,8 @@ I enjoy exploring data, understanding business problems, and turning data into m
 - Learning data visualization and business insights
 
 ### 📂 Featured Projects
-*Coming soon! I'll be adding my Data Analytics projects here.*
+
+Explore my repositories to see my Data Analytics practice and projects.
 
 ### 📫 Connect With Me
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/bharathi-madhu-575410239/)
