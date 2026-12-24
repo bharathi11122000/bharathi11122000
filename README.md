@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there! 👋 I'm Bharathi Madhu
 
-<!--
-**bharathi11122000/bharathi11122000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst | Interested in Retail & E-commerce Analytics
 
-Here are some ideas to get you started:
+I enjoy exploring data, understanding business problems, and turning data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Skills & Tools
+- SQL
+- Python
+- Power BI
+- Microsoft Excel
+- Tableau
+
+### 📊 What I'm Working On
+- Building Data Analytics projects
+- Practising SQL queries and data analysis
+- Learning data visualization and business insights
+
+### 📂 Featured Projects
+*Coming soon! I'll be adding my Data Analytics projects here.*
+
+### 📫 Connect With Me
+- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/bharathi-madhu-575410239)
+
+---
+
+⭐ Thanks for visiting my GitHub profile! Feel free to explore my projects and connect with me.
